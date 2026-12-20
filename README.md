@@ -48,11 +48,6 @@ A traffic light controller designed and simulated in **DSCH**, with pedestrian s
 
 The full project report, covering the design approach, logic, simulation, and results, is in the `report/` folder.
 
-## Contributors
-
-- Malak Patel (24ec466)
-- Aneek Sinha (24ec469)
-
 ## License
 
 This project was created for academic purposes. [Add a license if you want, e.g. MIT.]
